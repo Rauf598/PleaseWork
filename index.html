@@ -1,0 +1,221 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rauf Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="rain"></div>
+
+<header>
+
+  <div class="logo">Rauf</div>
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#about">About</a>
+
+    <a href="#skills">Skills</a>
+
+    <a href="#blog">Blog</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="hero-tag">
+
+      <span>Cybersecurity Student</span>
+
+    </div>
+
+    <h1 class="main-title">
+
+      RAUF
+
+    </h1>
+
+    <div class="hero-line"></div>
+
+    <p class="hero-description">
+
+      Exploring cybersecurity, technology,
+      and digital systems while continuously
+      improving my skills and experience.
+
+    </p>
+
+    <div class="buttons">
+
+      <button onclick="scrollToSection('about')">
+
+        About Me
+
+      </button>
+
+      <button
+      class="outline"
+      onclick="scrollToSection('skills')">
+
+        My Skills
+
+      </button>
+
+    </div>
+
+    <div class="search-area">
+
+      <input
+      type="text"
+      id="searchInput"
+      placeholder="Search sections...">
+
+      <button onclick="searchWebsite()">
+
+        Search
+
+      </button>
+
+    </div>
+
+    <div id="searchResult"></div>
+
+  </div>
+
+</section>
+
+<section class="cards">
+
+  <div class="card floating" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      Hey everyone, I'm Rauf.
+      My major is Cybersecurity, and I’m currently continuing to improve my knowledge and skills in the field.
+
+      <br><br>
+
+      I have participated in various volunteering activities, including work at the zoo, ice skating events, and WUF13.
+
+      <br><br>
+
+      I enjoy learning new things, exploring technology, and understanding how digital systems work.
+
+    </p>
+
+  </div>
+
+  <div class="card floating delay" id="skills">
+
+    <h2>Skills & Interests</h2>
+
+    <ul>
+
+      <li>Network Security</li>
+
+      <li>Python</li>
+
+      <li>Linux</li>
+
+      <li>Cryptography</li>
+
+      <li>Web Security</li>
+
+      <li>Penetration Testing</li>
+
+    </ul>
+
+  </div>
+
+  <div class="card floating delay2" id="blog">
+
+    <h2>Latest Thoughts</h2>
+
+    <div class="blog-item">
+
+      <h4>How HTTPS Works</h4>
+
+      <p>
+        Understanding SSL/TLS security.
+      </p>
+
+    </div>
+
+    <div class="blog-item">
+
+      <h4>Introduction to OpenPGP</h4>
+
+      <p>
+        How encryption protects communication.
+      </p>
+
+    </div>
+
+    <div class="blog-item">
+
+      <h4>Top Web Vulnerabilities</h4>
+
+      <p>
+        Common cybersecurity threats explained.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer id="contact">
+
+  <h2>Contact</h2>
+
+  <div class="contact-links">
+
+    <a
+    href="https://www.linkedin.com/in/rauf-c-744124386/"
+    target="_blank">
+
+      LinkedIn
+
+    </a>
+
+  </div>
+
+  <p>
+
+    © 2026 Rauf • Cybersecurity Portfolio
+
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
